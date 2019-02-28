@@ -1,0 +1,1 @@
+There are many settings in the mod options menu, such as hygiene and bladder rates, capacities, and a few experimental features which may or may not work. Needs can be enabled for specific types of pawn or active hediff.
