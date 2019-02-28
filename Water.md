@@ -1,0 +1,1 @@
+For plumbed running water you will need a piped well (NOT Primitive), water pump, and storage tower. Build wells over the indicated ground water areas, build either an electric pump or wind pump to pump the water, and a water tower to store the water, the pumps have a capacity and so do the wells so try and match them up.
