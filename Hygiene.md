@@ -1,0 +1,1 @@
+The most important thing to do after landing is build a latrine, a water tub, and a primitive well or nearby surface water to fill the tub, they will wash with the water tub but this will quickly become dirty and need filling with fresh water from the primitive well or surface water, after that everything is optional and just makes it easier for pawns to keep clean and happy.
