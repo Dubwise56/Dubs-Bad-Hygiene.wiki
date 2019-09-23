@@ -20,7 +20,7 @@ Check that they have a piped connection to the required buildings, showers and b
 
 **My pawns, are getting sick after using a toilet! Help.**
 
-Using a toilet, traversing through some terrain types and doing cleaning can "contaminate" the pawn. Contaminated pawn has higher chance of food poisoning when eating and can contract diseases like diarrhea and cholera. Provide them with basins to wash their hands after using a toilet and baths\showers to regularly clean themselves. Washing hands\taking a shower removes contamination.
+Using a toilet, or walking through sewage can contaminate a colonist. If the colonist then doesn't wash within a couple of days they can contract diseases like diarrhea and cholera. If there is a nearby basin or water tub then they will automatically wash their hands after using the toilet, and make sure they have enough facilities to wash daily. Washing hands\taking a shower removes contamination completely and also removes any carried dirt.
 
 **Why are my colonists urinating on the floor around the toilet and not in the toilet?**
 
