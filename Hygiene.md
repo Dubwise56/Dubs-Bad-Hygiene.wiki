@@ -14,13 +14,17 @@ For showers and baths you need the same water system, but a sewage outlet is not
 
 Bad hygiene means pawns haven't washed in a while, it reduces their social stats and makes them more likely to contract diseases, simply give them something to wash with like a water tub, sink, pond, river, showers, baths, or if they are stuck in a hospital bed doctors can clean them by hand.
 
-**My basins\toilets flashing broken pipe icon. Whats wrong?**
+**My basins\toilets have a flashing broken pipe icon. Whats wrong?**
 
-Check them all to have a connection to all necessary buildings water well, water pump, water storage tower, sewage outlet\septic tank\water treatment plant. Also it can show up on occasional clogging event (a cleaner pawn needs to go unclog it) and if you don't have any water stored.
+Check that they have a piped connection to the required buildings, showers and baths need a water tower, toilets need a water tower and sewage outlet\septic tank\water treatment plant, and radiators need a boiler. There's also a blocked drain mechanic where a cleaner needs to go and plunge the drain to clear it.
 
 **My pawns, are getting sick after using a toilet! Help.**
 
 Using a toilet, traversing through some terrain types and doing cleaning can "contaminate" the pawn. Contaminated pawn has higher chance of food poisoning when eating and can contract diseases like diarrhea and cholera. Provide them with basins to wash their hands after using a toilet and baths\showers to regularly clean themselves. Washing hands\taking a shower removes contamination.
+
+**Why are my colonists urinating on the floor around the toilet and not in the toilet?**
+
+They are drunk.
 
 **My water towers get contaminated during a toxic fallout! How can i stop it?**
 
