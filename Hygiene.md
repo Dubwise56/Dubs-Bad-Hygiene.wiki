@@ -26,10 +26,11 @@ Using a toilet, or walking through sewage can contaminate a colonist. If the col
 
 They are drunk.
 
-**My water towers get contaminated during a toxic fallout! How can i stop it?**
+**My water tower says its contaminated, how did it happen and how can i stop it?**
+To fix a contaminated water tower first solve the source of contamination, then press the drain button on the tower to empty it. Or you can research and build a water treatment system which can clean all contaminated water and water towers. 
+Water towers become contaminated if any connected well has a source of pollution within its area. If enough sources of pollution are detected that it can cause contamination of a water tower then an alert message should appear explaining exactly what is causing the pollution. Sources of pollution include sewage, dead bodies, deep drills, graves, burn pits, ash, poison ships, oil spills from Rimefeller, toxic fallout, and anything else that modders have patched into the pollution types def in bad hygiene.
 
-Water actually gets contaminated based on how clean the area where your water well building is placed. Toxic fallout and presence of sewage inside well's range can cause water contamination, as can also just a random event. You can drain water tower to clean it up and fill it again if it was a result of random event. But you will need to either research and construct Deep Water Wells to avoid surface water contamination via sewage\toxic fallout, or to construct and connect a filtration unit to your pipe grid. You only need one of those to completely eliminate water contamination problem.
 
-**Are there any water/sewage pipes we can build underground?**
+**Can i build hidden underground pipes?**
 
-You don't need a specific building for it. There is a mod option, that toggles how pipes are shown. You can make them always show, hide under floors with a nice "pipe-to-ground" graphic or completely hide them away. If you use Dub's Paint Shop mod, you can also paint pipes to look fitting for a small city.
+There is a mod setting to change how pipes are rendered, by default pipes are visible above ground and hidden under constructed floors, you can change the setting to hide them completely
