@@ -14,7 +14,7 @@ For showers and baths you need the same water system, but a sewage outlet is not
 
 Bad hygiene means pawns haven't washed in a while, it reduces their social stats and makes them more likely to contract diseases, simply give them something to wash with like a water tub, sink, pond, river, showers, baths, or if they are stuck in a hospital bed doctors can clean them by hand.
 
-**My basins\toilets have a flashing broken pipe icon. Whats wrong?**
+**My fixtures have a flashing broken pipe icon. Whats wrong?**
 
 Check that they have a piped connection to the required buildings, showers and baths need a water tower, toilets need a water tower and sewage outlet\septic tank\water treatment plant, and radiators need a boiler. There's also a blocked drain mechanic where a cleaner needs to go and plunge the drain to clear it.
 
