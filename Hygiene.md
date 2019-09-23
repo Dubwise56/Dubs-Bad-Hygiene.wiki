@@ -4,7 +4,7 @@ The most important thing to do after landing is build a latrine, a water tub, an
 
 You only need a latrine, and a water tub for them to wash with. The latrine will need to be emptied and the waste dumped or burned in a burn pit, the wash tub will need to be filled with water from a primitive well, or ponds, or rivers.
 
-**How do i setup a full sanitation system?**
+**How do i set up a full sanitation system?**
 
 For flushing toilets and latrines you need a piped well to access ground water (not primitive), a water tower to store water (not hot water tank), a pump to pump water from the well to the tower (wind pump only works when windy), and a sewage outlet to dump the waste into a river pond or just on the ground.
 
