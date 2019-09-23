@@ -16,7 +16,7 @@ Bad hygiene means pawns haven't washed in a while, it reduces their social stats
 
 **My fixtures have a flashing broken pipe icon. Whats wrong?**
 
-Check that they have a piped connection to the required buildings, showers and baths need a water tower, toilets need a water tower and sewage outlet\septic tank\water treatment plant, and radiators need a boiler. There's also a blocked drain mechanic where a cleaner needs to go and plunge the drain to clear it.
+Check that they have a piped connection to the required buildings, showers and baths need a water tower, toilets need a water tower and sewage outlet\septic tank\water treatment plant, and radiators need a boiler. There's also a blocked drain mechanic where a cleaner needs to go and plunge the drain to clear it, it will read blocked in the inspect tab if that's the case, this can also happen to sewage outlets if too much sewage has filled the cells around it and its blocked the flow, use the remove sewage designator to clear it and place more sewage outlets or septic tanks to handle the load.
 
 **My pawns, are getting sick after using a toilet! Help.**
 
