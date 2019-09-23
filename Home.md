@@ -7,3 +7,5 @@ Click the buttons to view the thingies
 
 ![](https://i.imgur.com/5Szqiqo.png)
 [Patreon](https://www.patreon.com/dubwise56)
+
+[![Foo](http://www.google.com.au/images/nav_logo7.png)](http://google.com.au/)
