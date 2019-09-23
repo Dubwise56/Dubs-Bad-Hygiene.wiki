@@ -2,7 +2,7 @@ The most important thing to do after landing is build a latrine, a water tub, an
 
 **Whats the minimum that i need for pawns to be happy?**
 
-You only need a latrine, and a water tub for them to wash with. The latrine will need to be emptied and the waste dumped or burned in a burn pit, the wash tub will need to be filled with water from a primitive well, or ponds, or rivers.
+You only need a latrine, and a water tub for them to wash with. When the water tub becomes dirty it will need to be refilled with water from a primitive well, or ponds, or rivers. The latrine will need to be emptied which produces drums of sewage, these can be hauled to a dumping spot then stored or kicked over, or they can burned as fuel in a burn pit like logs in a campfire, the burn pit also allows you to burn junk, and acts as a heat source in emergencies, both options have a risk of contamination if the pawns stand in the area of burning waste or walk through the sewage they kicked over. This covers basic survival scenarios where you have no other options.
 
 **How do i set up a full sanitation system?**
 
