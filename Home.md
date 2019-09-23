@@ -1,6 +1,6 @@
 Welcome to the Dubs-Bad-Hygiene wiki!
 
-Click the buttons to view the thingies
+Click the buttons on the right to view the thingies
 
 Support links
 
