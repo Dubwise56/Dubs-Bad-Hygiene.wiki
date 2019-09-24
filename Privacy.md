@@ -3,4 +3,3 @@ Colonists and visitors shouldn't wander into occupied toilets or try to use a sh
 Couples won't mind seeing each other, prisoners also don't care since they have low expectations.
 You can have same sex showers like a typical locker room using the gender restrictions.
 You can make private en suite bathrooms, link the room to a bed by using the link button on any fixture, they can be shared by couples.
-Pawns will search only a small radius for toilets when they are outside of the home area to prevent them making long trips to the bathroom, so make sure a toilet or latrine is nearby if you are off mining on the other side of the map.
