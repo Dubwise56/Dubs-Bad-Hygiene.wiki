@@ -2,7 +2,9 @@ Welcome to the Dubs-Bad-Hygiene wiki!
 
 Click the buttons on the right to view the thingies
 
-Support links
+If you have enjoyed the content i have added to the game over the years please consider showing support
+
+[![Foo](https://i.imgur.com/v2Jk4qf.png)](paypal.me/dubwise56)
 
 [![Foo](https://i.imgur.com/h2zFmKV.png)](https://ko-fi.com/T6T6MYO0)
 
