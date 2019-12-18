@@ -8,5 +8,5 @@ Build either an electric pump or wind pump to pump the water, and a water tower 
 
 The pumps have a capacity and so do the wells so try and match them up, for example if it reads 50% piped pump/ground capacity then you can add more pumps to make use of unused ground capacity, if it reads 100% and the pump capacity is much higher than the ground capacity then you need more wells
 
-![](https://i.imgur.com/ppTSPgd.png)
+![](https://i.imgur.com/WT0ekBh.png)
 
