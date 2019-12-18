@@ -1,6 +1,6 @@
 For plumbed running water you will need a piped well (NOT Primitive), water pump, and storage tower. Build wells over the indicated ground water areas, rivers and ponds automatically generate ground water area, a specific kind of pipe or well is not required to access river water just use normal wells.
 
-![](https://i.imgur.com/v2tpc8b.jpg)
+![](https://i.imgur.com/yiFbnrh.png)
 
 Build either an electric pump or wind pump to pump the water, and a water tower to store the water
 
